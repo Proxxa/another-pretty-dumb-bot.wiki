@@ -1,1 +1,1 @@
-This is a footer
+[Up to the top!](https://github.com/Proxxaaa/another-pretty-dumb-bot/wiki#)
