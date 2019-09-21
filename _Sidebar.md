@@ -1,0 +1,1 @@
+[Troubleshooting Page](https://github.com/Proxxaaa/another-pretty-dumb-bot/wiki/Troubleshooting)
